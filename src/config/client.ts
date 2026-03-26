@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "2",
 
   // Services
   services: [
@@ -79,9 +79,8 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Jenny S", rating: 5, text: "We've used Tudor Landscapes for all our garden projects (walls, fencing, patios, steps, verandas, bases for greenhouse & sheds) since moving to the area. This is testament to the quality of Greg's work and his professionalism. He is …  ", date: "2 years ago" },
+    { name: "Mary Parker", rating: 5, text: "I was very impressed with the quality of the work. Greg's attitude was very friendly yet professional.  A trusted fencer. Would thoroughly recommend.  ", date: "2 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
